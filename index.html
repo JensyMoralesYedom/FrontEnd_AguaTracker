@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Aguatracker" content="width=device-width, initial-scale=1.0">
+    <title>Aguatracker</title>
+    <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+    <h1>Bienvenido a Aguatracker</h1>
+    <div id="Menu" style="background-color: rgb(187, 71, 39); color: #fffcfc;">
+        <h3>Ha cambiado tu actividad fisica hoy?</h3>
+        <label for="inputactivity">Indica tu actividad aqui: </label>
+        <select name="" id="inputactivity   ">
+            <option value="0">Sedentary</option>
+            <option value="350">Light</option>
+            <option value="500">Moderate</option>
+            <option value="800">Intense</option>
+        </select>
+            
+        
+        <br>
+        <hr>
+    </div>
+    <div id="inputAgua">
+        <form>
+            <label for="aguaml">Intruduzca la cantidad de agua en ml</label>
+            <input type="number" name="" id="inputaguaml">
+            <button id="btnguardaragua">Guardar</button>
+        </form>
+    </div>
+
+    <div id="Dashboard">
+        <h2 id="stataguatomada">Agua tomada: </h2>
+        <h2 id="statmetadiaria">Meta del dia: </h2>
+    </div>
+</body>
+</html>
