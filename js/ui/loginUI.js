@@ -16,11 +16,12 @@ btnIngresar.addEventListener("click", async (e) =>{
     }
     let respuesta = await iniciarSesion(data)
 
-    if(!respuesta.success)
+    if(!respuesta.success && !contenedorAlertas.hasChildNodes())
     {
         let alerta = document.createElement("h2")
-        alerta.textContent = "XD"
-        document.body.appendChild(alerta)
+        alerta.textContent = respuesta.error
+        alerta.classList.add("alerta")
+        contenedorAlertas.appendChild(alerta)
         return 
     }
 

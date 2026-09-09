@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrate en AguaTracker</title>
+    <script type="module" src="/js/ui/registerUI.js"></script>
+</head>
+<body>
+    <h1>Registrate en AguaTracker</h1>
+    <form action="register.html" method="post">
+        <div id="alertContainer">
+
+        </div>
+
+        <label for="username">Nombre de usuario:</label>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="weight">Peso:</label>
+        <input type="number" id="weight" name="weight" required><br><br>
+
+        <label for="Activity">Nivel de actividad:</label>
+        <select id="Activity" name="Activity" required>
+            <option value=0>Sedentario</option>
+            <option value=350>Ligero</option>
+            <option value=500>Moderado</option>
+            <option value=700>Intenso</option>
+            <option value=1000></option>
+        </select><br><br>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <button type="submit">Registrarse</button>
+</body>
+</html>

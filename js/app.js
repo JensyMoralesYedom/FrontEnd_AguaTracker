@@ -1,9 +1,17 @@
 import { guardarInTake } from "./api/waterintake.js"
+import { obtenerResumenDiario } from "./api/dailyResume.js"
+import { decodificarToken } from "./utils/tokenManagerUtil.js"
+
 let token = localStorage.getItem("token") 
-if(!token)
+let decodedToken = decodificarToken(token)
+let userId = decodedToken ? decodedToken.UserId : null
+if(!token || !decodedToken)
 {
     window.location.href = "login.html"
 }
+
+document.addEventListener("DOMContentLoaded", actualizarEstadisticas)
+
 const inputActivity = document.getElementById("activity")
 const inputAguaMl = document.getElementById("inputaguaml")
 const bloqueAgua = document.getElementById("inputAgua")
@@ -25,6 +33,10 @@ btnGuardar.addEventListener("click", async (e) => {
     }
 })
 
+
+async function actualizarEstadisticas() {
+
+}
 
 
 

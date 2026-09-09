@@ -1,4 +1,4 @@
-const rute = "https://localhost:7044/api/WaterIntake"
+const rute = "http://localhost:5231/api/WaterIntake"
 
 export async function guardarInTake(waterIntake) {
     let user = {
