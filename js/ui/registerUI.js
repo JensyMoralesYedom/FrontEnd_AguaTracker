@@ -12,10 +12,22 @@ const passwordInput = document.getElementById("password")
 // const confirmPasswordInput = document.getElementById("confirmPassword")
 const registerButton = document.getElementById("registerButton")
 const alertContainer = document.getElementById("alertContainer")
+const form = document.getElementById("registerform")
 
 
 registerButton.addEventListener("click", async (e) => {
     e.preventDefault()
+    await registrar()    
+})
+
+form.addEventListener("submit", async (e) => {
+    
+    await registrar()    
+})
+
+async function registrar() {
+
+
     let username = usernameInput.value
     let weight = parseInt(weightInput.value)
     let activity = parseInt(activityInput.value)
@@ -23,7 +35,7 @@ registerButton.addEventListener("click", async (e) => {
     let password = passwordInput.value
 
     let data = {
-        'Username': username,
+        'Name': username,
         'Weight': weight,
         'Activity': activity,
         'Email': email,
@@ -42,4 +54,4 @@ registerButton.addEventListener("click", async (e) => {
     }
 
     window.location.href = '../index.html'
-})
+}

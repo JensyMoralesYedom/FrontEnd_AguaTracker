@@ -1,4 +1,4 @@
-const rute = "http://localhost:5231/api/Auth/"
+const rute = "https://localhost:7044/api/Auth/"
 
 export async function iniciarSesion(data) {
     let respuesta = await fetch(rute + 'login',{
@@ -19,8 +19,8 @@ export async function iniciarSesion(data) {
     }
     let datos = await respuesta.json()
     
-    let token = datos.Token
-    localStorage.setItem("token", JSON.stringify(token))
+    let token = datos.token
+    localStorage.setItem('token', token)
 
     return {
         'success': true,
@@ -49,12 +49,12 @@ export async function registrarUsuario(data) {
 
     let datos = await respuesta.json()
     
-    let token = datos.Token
-    localStorage.setItem("token", JSON.stringify(token))
+    let token = datos.token
+    localStorage.setItem('token', token)
 
     return {
         'success': true,
         'error': null,
-        'value': await respuesta.json()
+        'value': datos
     }
 }

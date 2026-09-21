@@ -1,13 +1,10 @@
-const rute = "http://localhost:5231/api/WaterIntake"
+const rute = "https://localhost:7044/api/WaterIntake"
 
-export async function guardarInTake(waterIntake) {
-    let user = {
-        id: 1,
-        name: "ExampleUser"
-    }
+export async function guardarInTake(waterIntake,userId) {
+    
     let date = new Date().toISOString().split('T')[0];
 
-    let respuesta = await fetch(rute + "/user/" + user.id.toString() + "/date/" + date.toString() , 
+    let respuesta = await fetch(rute + "/user/" + userId.toString() + "/date/" + date.toString() , 
     {
         method: 'POST',
         headers : {
